@@ -1,0 +1,333 @@
+.textlink,
+.access-form .back,
+.pagination a {
+  color: var(--accent);
+  white-space: normal;
+}
+.textlink:hover,
+.access-form .back:hover,
+.pagination a:hover {
+  color: var(--fg);
+}
+.access-page {
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: clamp(32px, 8vh, 100px) auto;
+  align-items: stretch;
+  min-height: 520px;
+  gap: 6vw;
+}
+.access-form {
+  align-self: center;
+  max-width: 360px;
+  width: 100%;
+  justify-self: center;
+}
+.access-form .back {
+  color: var(--muted);
+  margin-bottom: 30px;
+}
+.access-form h1,
+.docs-page h1 {
+  font-size: clamp(28px, 3vw, 38px);
+  letter-spacing: -1.25px;
+  font-weight: 610;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.access-form > p {
+  margin: 9px 0 25px;
+}
+.access-form input,
+.access-form form button {
+  height: 44px;
+  font-size: 14px;
+}
+.access-form form button {
+  margin-top: 4px;
+}
+.access-art {
+  align-self: center;
+  width: 100%;
+}
+.access-art .demo {
+  justify-self: auto;
+  margin: auto;
+}
+.server,
+.server span,
+.access-level,
+.docs-page aside strong {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.server,
+.access-level {
+  font-size: 12px;
+  color: var(--muted);
+}
+.server span:before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--wire);
+}
+.server .Connected:before {
+  background: var(--accent);
+}
+.server .Unavailable:before {
+  background: #ef8e83;
+}
+.service-list {
+  margin-top: 32px;
+  border-top: 1px solid var(--border);
+}
+.service {
+  display: grid;
+  grid-template-columns: 35px 1fr 155px 78px;
+  gap: 23px;
+  align-items: center;
+  padding: 26px 6px;
+  border-bottom: 1px solid var(--line);
+}
+.service h2,
+.service p {
+  margin: 0;
+}
+.service h2 a {
+  font-size: 17px;
+  font-weight: 580;
+  letter-spacing: -0.4px;
+}
+.service p {
+  margin-top: 7px;
+  max-width: 540px;
+}
+.service h2 svg {
+  color: var(--quiet);
+}
+.service h2 a:hover,
+.service h2 a:hover svg {
+  color: var(--accent);
+}
+.service-icon {
+  width: 27px;
+  height: 27px;
+  stroke-width: 1.5;
+  color: var(--sky);
+  align-self: start;
+}
+.service:nth-child(even) .service-icon {
+  color: var(--accent);
+}
+.access-level svg {
+  width: 14px;
+}
+.docs-page {
+  max-width: 1100px;
+  margin: 42px auto 60px;
+  display: grid;
+  grid-template-columns: 242px minmax(0, 1fr);
+  gap: clamp(30px, 6vw, 96px);
+  align-items: start;
+}
+.docs-page aside {
+  position: sticky;
+  top: 20px;
+  border-right: 1px solid var(--line);
+  padding-right: 24px;
+  max-height: calc(100dvh - 40px);
+  overflow: auto;
+}
+.docs-page aside strong {
+  font-size: 16px;
+}
+.docs-page aside strong svg {
+  width: 19px;
+  color: var(--accent);
+}
+.docs-page .search {
+  margin: 20px 0 14px;
+}
+.contents {
+  display: grid;
+  gap: 3px;
+}
+.contents a {
+  justify-content: start;
+  padding: 10px;
+  color: var(--muted);
+  border-radius: 6px;
+  white-space: normal;
+}
+.contents a:hover {
+  background: var(--panel);
+}
+.contents a[aria-current] {
+  background: var(--surface);
+  color: var(--accent);
+}
+.docs-page article {
+  max-width: 710px;
+}
+.crumb {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 4px 0 20px;
+}
+.crumb span {
+  margin: 0 8px;
+  color: var(--quiet);
+}
+.docs-page h2 {
+  font-size: 19px;
+  letter-spacing: -0.5px;
+  margin: 26px 0 7px;
+}
+.docs-page p {
+  font-size: 15px;
+  line-height: 1.78;
+  margin: 8px 0 16px;
+}
+.docs-page .intro {
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 14px 0 27px;
+}
+.docs-page .definition p {
+  font-size: 14px;
+  margin: 0;
+}
+.docs-page .example .row {
+  padding: 12px 18px;
+  border-top: 1px solid var(--border);
+}
+.docs-page .example .preview {
+  height: 160px;
+  border: 0;
+}
+.pagination {
+  margin-top: 36px;
+  display: flex;
+  gap: 20px;
+  border-top: 1px solid var(--border);
+  padding-top: 22px;
+}
+.pagination a {
+  color: var(--muted);
+  text-align: left;
+}
+.pagination .right {
+  text-align: right;
+}
+@media (max-width: 840px) {
+  .service {
+    grid-template-columns: 32px 1fr auto;
+    gap: 12px;
+  }
+  .service .access-level {
+    grid-column: 2;
+  }
+  .service .textlink {
+    grid-column: 3;
+    grid-row: 1/3;
+  }
+  .docs-page {
+    grid-template-columns: 192px minmax(0, 1fr);
+    gap: 22px;
+  }
+  .docs-page aside {
+    padding-right: 12px;
+  }
+  .docs-page .definition {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .docs-page .definition p {
+    width: 100%;
+  }
+}
+@media (max-width: 700px) {
+  .access-page {
+    display: block;
+    min-height: auto;
+    padding: 0 8px;
+  }
+  .access-art {
+    display: none;
+  }
+  .access-form {
+    margin: auto;
+  }
+  .docs-page {
+    display: block;
+    margin: 24px auto;
+    padding: 0 4px;
+  }
+  .docs-page aside {
+    position: static;
+    border: 0;
+    max-height: none;
+    padding: 0;
+  }
+  .docs-page .search {
+    margin: 12px 0;
+  }
+  .contents {
+    display: flex;
+    overflow-x: auto;
+    padding: 3px 0 9px;
+  }
+  .contents a {
+    white-space: nowrap;
+  }
+  .crumb {
+    display: none;
+  }
+  .docs-page article {
+    margin-top: 20px;
+  }
+  .docs-page .intro {
+    font-size: 15px;
+  }
+  .docs-page .example .row {
+    padding: 10px;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  .docs-page .example button {
+    font-size: 12px;
+    padding: 0 9px;
+  }
+  .docs-page .example .preview {
+    height: 123px;
+  }
+  .service {
+    grid-template-columns: 25px auto 1fr;
+    padding: 20px 0;
+  }
+  .service div {
+    grid-column: 2/4;
+  }
+  .service .textlink {
+    grid-row: 2;
+    justify-self: end;
+  }
+  .service-icon {
+    width: 22px;
+    height: 22px;
+  }
+  .access-form input {
+    font-size: 16px;
+  }
+  .pagination a {
+    font-size: 12px;
+  }
+  #login {
+    font-size: 12px;
+    padding: 0 8px;
+  }
+}

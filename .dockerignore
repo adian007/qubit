@@ -1,0 +1,6 @@
+*
+!*.js
+!public/
+!public/**
+!package*.json
+!.build-cache/_cacache/**
